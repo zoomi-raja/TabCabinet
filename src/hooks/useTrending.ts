@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { TrendingRepo } from '../types';
 
-const CACHE_KEY = 'trending:v2';
+const CACHE_KEY = 'trending:v3';
 const TTL_MS = 60 * 60 * 1000; // GitHub's unauthenticated search limit is only 10 requests/min
 
 interface Cached {
@@ -24,7 +24,12 @@ async function readCache(): Promise<Cached | null> {
 }
 
 async function fetchRepos(signal: AbortSignal): Promise<TrendingRepo[]> {
-  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent('stars:>1000')}&sort=stars&order=desc&per_page=5`;
+  // Repositories created in the last month, ranked by stars.
+  const since = new Date();
+  since.setMonth(since.getMonth() - 1);
+  const sinceIso = since.toISOString().slice(0, 10);
+  const query = `created:>=${sinceIso}`;
+  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(query)}&sort=stars&order=desc&per_page=5`;
   const res = await fetch(url, {
     signal,
     headers: { Accept: 'application/vnd.github+json' },
