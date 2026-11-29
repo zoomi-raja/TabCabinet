@@ -121,7 +121,7 @@ function TrendingBody({ onSave }: { onSave: (r: TrendingRepo) => void }) {
   return (
     <div className="drawer__body">
       <div className="drawer__note">
-        <span>Most-starred repositories on GitHub.</span>
+        <span>Most-starred repositories created in the last month.</span>
         {t.status === 'error' ? (
           <span className="drawer__error">{t.error}</span>
         ) : null}

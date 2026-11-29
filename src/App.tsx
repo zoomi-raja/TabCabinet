@@ -84,7 +84,11 @@ export default function App() {
   const [view, setView] = usePersistentState<ViewMode>('view', 'grid');
   const [sort, setSort] = usePersistentState<SortMode>('sort', 'name');
   const [sidebarOpen, setSidebarOpen] = usePersistentState('sidebar', true);
-  const [trendingOpen, setTrendingOpen] = usePersistentState('trending', true);
+  // Key bumped so existing installs (previously default-open) start collapsed.
+  const [trendingOpen, setTrendingOpen] = usePersistentState(
+    'trending:v2',
+    false,
+  );
 
   const [filter, setFilter] = useState<FilterMode>('all');
   const [query, setQuery] = useState('');
