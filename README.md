@@ -112,6 +112,10 @@ Yes, deleting a folder removes everything inside it from Chrome. TabCabinet asks
 **Can I copy a whole folder?**
 Not yet. You can move a folder (cut and paste) and copy single bookmarks.
 
+## 🤝 Contributing
+
+Contributions are welcome! If you find a bug or have an idea for improvement, feel free to open an issue or submit a pull request.
+
 ## 📄 License
 
 TabCabinet is free and open source under the [MIT License](LICENSE). You can use, copy, modify and share it, as long as the copyright notice stays with it.
