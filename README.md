@@ -4,7 +4,7 @@
 
 **Your Chrome bookmarks, organized like folders, on every new tab.**
 
-TabCabinet turns the new tab page into a clean file-explorer for your bookmarks, with the five most-starred GitHub projects waiting underneath.
+TabCabinet turns the new tab page into a clean file-explorer for your bookmarks, with trending GitHub repositories waiting underneath.
 
 <img src="assets/screenshots/hero.png" alt="TabCabinet showing bookmarks as folders on the new tab page" width="860">
 
@@ -19,7 +19,7 @@ TabCabinet turns the new tab page into a clean file-explorer for your bookmarks,
 - 🧹 **Keep things tidy.** Create, rename, move and delete folders and bookmarks. Right-click anything for the full menu.
 - 👀 **Pick the view you like.** Large icons, tiles, or a detailed list. Sort by name, site or date.
 - 🎨 **Three themes.** Light, Dark and Fluent blue. One click on the toolbar switches between them.
-- ⭐ **Discover great projects.** A drawer shows the five most-starred repositories on GitHub. Save any of them to your bookmarks in one click.
+- ⭐ **Discover great projects.** Discover trending GitHub repositories in a dedicated drawer. Save interesting projects to your bookmarks in one click.
 - 🔄 **Always up to date.** Add a bookmark anywhere in Chrome and it appears here instantly.
 
 ## 🖼️ Themes
@@ -93,7 +93,7 @@ Then follow steps 2–5 above, choosing the `dist` folder.
 
 - Your bookmarks stay on your computer. TabCabinet only reads and edits what Chrome already stores.
 - It does **not** see your open tabs or browsing history.
-- The only thing it fetches from the internet is the list of most-starred GitHub projects, which it remembers for an hour.
+- The only thing it fetches from the internet is trending GitHub repository data, which it caches for an hour.
 
 ## ❓ Questions
 
